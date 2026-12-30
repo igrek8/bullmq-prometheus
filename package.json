@@ -6,7 +6,7 @@
     "start": "node main.mjs"
   },
   "dependencies": {
-    "bullmq": "6.9.2",
+    "bullmq": "6.9.3",
     "fastify": "5.12.10",
     "ioredis": "6.2.0"
   }
